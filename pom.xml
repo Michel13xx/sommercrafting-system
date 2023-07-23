@@ -18,7 +18,7 @@
             <artifactId>spigot-api</artifactId>
             <version>1.12</version>
             <scope>system</scope>
-            <systemPath>c:/Users/miche/Desktop/Progamiren/API/spigot-1.12.jar</systemPath>
+            <systemPath>c:/Users/michel/Desktop/Progamiren/API/spigot-1.12.jar</systemPath>
         </dependency>
     </dependencies>
 
