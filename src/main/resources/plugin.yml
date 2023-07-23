@@ -1,0 +1,82 @@
+name: sommercrafting-system
+version: 1.0
+author: Michel
+main: sommercrafting.Main.Main
+
+commands:
+  floex:
+    description: Floex command
+    usage: /floex
+
+  heal:
+    description: heal
+    usage: /heal
+  fly:
+    description: Fliegen ein/aus
+    usage: /fly [Spielername]
+  gamemode:
+    description: Gamemode änderen
+  gm:
+    aliases: [gmc,gma.gms,gmsp]
+  warp:
+    description: Warps
+  Bewerbung:
+    description: Infos zum Bewerbung
+  Yt:
+    description: Anforderung an YT
+  Sup:
+    description: Anforderung an Sup
+  ccc:
+    description: ClearChat
+    usage: /ccc
+    aliases: [ccc,clearchat]
+  Sommer:
+    description: SOMMMMMMMMMMMMMMMMER
+    aliases: [Sommercrafting,sommer]
+  tpa:
+    description: Send a teleport request to a player on the server.
+    aliases: [tpr, tprequest]
+    permission: simpletp.tpa
+    permission-message: You do not have permission to use this command!
+  tpaccept:
+    description: Accept a teleport request.
+    aliases: accept
+    permission: simpletp.tpaccept
+    permission-message: You do not have permission to use this command!
+  tpdeny:
+    description: Deny a teleport request.
+    aliases: deny
+    permission: simpletp.tpdeny
+    permission-message: You do not have permission to use this command!
+  teleport:
+    description: Teleportiere dich zu einem Spieler!
+    usage: /<command> [Player]
+    permission: TP.teleport
+    aliases: [tp]
+  teleporthere:
+    description: Teleportiere einen Spieler zu dir!
+    usage: /<command> [Player]
+    permission: TP.teleporthere
+    aliases: [tphere]
+  delwarp:
+  setwarp:
+  warp:
+  warps:
+  invsee:
+  enderchest:
+    aliases: [ec]
+  night:
+  day:
+    description:
+      Setzt die Zeit auf Tag
+    aliases: [Tag]
+  home:
+    description: Homes
+  sethome:
+    description: Mach dir Home
+  sign:
+  unsign:
+  setspawn:
+    description: Setzt den Spawn
+  spawn:
+    description: Teleportiert dich zum Spawn
